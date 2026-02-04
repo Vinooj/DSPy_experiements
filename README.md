@@ -24,9 +24,6 @@ DSPy allows developers to treat large language models as subroutines in their co
 The project requires Python 3.12+ and includes the following key dependencies:
 - `dspy-ai>=3.1.2` - Core DSPy framework
 - `gepa>=0.0.24` - Evolutionary program optimization
-- `google-adk>=1.23.0` - Google ADK integration
-- `google-auth>=2.47.0` - Google authentication
-- `google-cloud-discoveryengine>=0.13.12` - Google Cloud Discovery Engine
 - `litellm>=1.81.3` - Unified LLM API interface
 - `mlflow>=3.8.1` - ML experiment tracking
 - `marimo[recommended]>=0.19.6` - Interactive notebook environment
@@ -43,25 +40,21 @@ The project requires Python 3.12+ and includes the following key dependencies:
 
 2. **Install dependencies**
    ```bash
-   pip install -e .
+   uv sync
    ```
 
 3. **For Ollama integration** (used in program evolution):
    - Install Ollama: https://ollama.ai/
-   - Pull the required model: `ollama pull qwen3:latest`
+   - Pull the required model: `ollama pull qwen3:latest` # StudentLLM
+   - Pull the required model: `ollama pull gemma3:4b`    # JudgeLLM
    - Start Ollama server: `ollama serve`
 
 ## Running the Experiments
 
 ### DSPy Tutorial
-Run the Marimo notebook:
+Run the Marimo notebook ( NOTE: In VSCode install marimo from extension):
 ```bash
 marimo run dspy_gepa_tutorial_marimo.py
-```
-
-Or open the Jupyter notebook:
-```bash
-jupyter notebook tutorial_dspy_gepa_customer_agent.ipynb
 ```
 
 ### Program Evolution Experiment
@@ -93,6 +86,4 @@ Feel free to experiment with the code, add new examples, or improve existing imp
 
 - [DSPy Documentation](https://dspy.ai/)
 - [DSPy GitHub](https://github.com/stanfordnlp/dspy)
-- [Gepa Library](https://github.com/gepa/gepa)
-- [Marimo Documentation](https://marimo.io/)</content>
-<parameter name="filePath">/Users/vinoo/Projects/ML/DSPy_experiements/README.md
+- [Marimo Documentation](https://marimo.io/)
