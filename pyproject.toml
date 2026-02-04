@@ -1,0 +1,15 @@
+[project]
+name = "DSPy_experiements"
+version = "0.1.0"
+description = "DSPy experiements"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dspy-ai>=3.1.2",
+    "gepa>=0.0.24",
+    "litellm>=1.81.3",
+    "mlflow>=3.8.1",
+    "marimo[recommended]>=0.19.6",
+    "graphviz>=0.21",
+    "datasets>=4.5.0",
+]
